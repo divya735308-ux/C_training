@@ -1,0 +1,18 @@
+#include <stdio.h>
+#include <string.h>
+void main()
+    {
+        char str1[30],str2[30];
+        printf("enter first string:");
+        scanf("%s",str1);
+        printf("enter second string:");
+        scanf("%s",str2);
+        if (strcmp(str1,str2)==0)
+        {
+            printf("both string are same\n");
+         }
+         else
+         {
+             printf("string are not same\n");
+         }
+    }
